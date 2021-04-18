@@ -1,4 +1,4 @@
 Welcome to Jamie's ops-301n1-readings wiki! The next greatest thing to Wikipedia itself.
 
-1. [Windows Server](#)
+1. [Windows Server](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-01)
 2. [Domain Controller](https://github.com/JGiannini/ops-301n1-readings/wiki/reading-class-01)
