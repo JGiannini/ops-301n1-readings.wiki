@@ -36,3 +36,23 @@
 * Remember, the Domain Controller is used to control what PCs on a domain can or can not do.  
 
 Source: https://www.howtogeek.com/194069/what-is-a-windows-domain-and-how-does-it-affect-my-pc/
+
+# Top 10 Dangerous DNS Attacks and Prevention Measures
+## UDP
+* DNS mostly uses UDP, and sometimes TCP. UDP is connectionless, making it easier to fool.
+* This makes it popular as a DDoS attack
+* According to [IDC research](https://www.efficientip.com/resources/idc-dns-threat-report-2019/), in the United States the average price of a DNS attack is more than $1 million.
+
+## Common DNS Attacks
+1. DNS Cache Poisoning Attack
+2. Distributed Reflection Denial of Service (DRDoS)
+3. DNS Hijacking
+4. Phantom Domain Attack
+5. TCP SYN Floods
+6. Random Subdomain Attack
+7. DNS Tunneling
+8. DNS Flood Attack
+9. Domain Hijacking
+10. Botnet-based Attacks
+
+Reference: https://cybersecuritynews.com/dns-attacks/
