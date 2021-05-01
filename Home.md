@@ -4,3 +4,4 @@ Welcome to Jamie's ops-301n1-readings wiki! The next greatest thing to Wikipedia
 2. [Domain Controller](https://github.com/JGiannini/ops-301n1-readings/wiki/reading-class-01)
 3. [Active Directory](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-03)
 4. [Group Policy](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-04)
+5. [Patch Management](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-05)
