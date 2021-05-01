@@ -16,4 +16,6 @@
 ## Not Just Microsoft
 * Other companies have joined the Tuesday party--Adobe, for example. 
 
+Source: https://www.howtogeek.com/443161/what-is-patch-tuesday-for-windows-and-when-is-it/
+
 
