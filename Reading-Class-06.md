@@ -17,8 +17,29 @@
 * Presentation
 * Application
 
+* Big takeaway: A portion of an IP address gets allocated for both network and host identification. Devices on the same network can communicate effectively at Layer 2, while devices on different networks communicate by directing output data to routers that are in charge of delivery to the other network.
 
 # What Is Wireshark and How Is It Used?
+## Wireshark
+* Wireshark is a network protocol analyzer. It captures packets from a network connection.
+* A packet is a discrete unit of data in a typical Ethernet network
+* Programs like this are called packet sniffers
+
+## 3 Tasks to Rule Them All
+Wireshark does three essentials things:
+* Packet Capture - listen to network connection in real-time and grab the traffic stream, which could be 10s of thousands of packets at a time.
+* Filtering - Slices and dices all of the random live data using filters. Applying a filter helps us get the info we need to see
+* Visualization - Lets us dive right into the middle of a network packet and visualize the entire conversation and network stream.
+
+Packet sniffing is kinda like cave spelunking. We are using a "flashlight" to see what cool stuff we can find. Wireshark lets us hunt around tunnels and tubes to see what we can see! 
+
+## What it is used for
+* Helps us troubleshoot networks that might be encountering performance issues. 
+* We can use Wireshark to trace connections, view contents of suspicious network transactions and identify bursts of network traffic. 
+
+## When we use it
+* Government agencies, educational institutions, corporations, small businesses and nonprofits alike to troubleshoot network issues, or we can use it as a learning tool ourselves to help understand network traffic analysis and how communication takes place when certain protocols are used and where things can go wrong when issues occur.
+* Important to keep it mind that it can't help us if we don't understand network protocols. We need to understand three-way handshakes and protocols like TCP, UDP, DHCP, and ICMP. It also can't grab traffic from all of the other systems on the network or apply actual alerts because it is NOT an intrusion detection system (IDS)  
 
 
 Resources:
