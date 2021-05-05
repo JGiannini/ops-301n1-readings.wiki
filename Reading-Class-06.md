@@ -10,7 +10,9 @@
 * Physical - Cables used to actually transmit data
 * Data Link - Consists of the Media Address Control (MAC) sublayer, like a serial number attached to a mobile home for example. Computers all have a similar addressing scheme, with an address etched into the physical network interface card that is unique and identifies the device. Also contains the Data Link sublayer, which is how data frames are structured and placed on the network for data to be able to transmit. A Frame contains the MAC address of the source of the frame and the MAC address of the intended recipient.  
 * Network - This layer provides the structure for how data is best transferred from one network to another. Just like the postal service delivers packages to addresses, we need to use routers. At this layer we create an outside "envelope" over the layer 2 frame that also includes the layer 3 address of the sender of the packet PLUS the layer 3 address of the recipient. 
-* Transport
+     * We can divide Layer 3 addresses in a way that we can identify a specific network address and a specific host / group of hosts. 
+     * When the recipient's network address is different from the sender's network address, packets get directed to the network's router for delivery!
+* Transport - We use the TCP/IP protocols for communication across networks. 
 * Session
 * Presentation
 * Application
