@@ -5,4 +5,4 @@ Welcome to Jamie's ops-301n1-readings wiki! The next greatest thing to Wikipedia
 3. [Active Directory](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-03)
 4. [Group Policy](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-04)
 5. [Patch Management](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-05)
-6. [Network Traffic Analysis with Wireshark](#)
+6. [Network Traffic Analysis with Wireshark](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-06)
