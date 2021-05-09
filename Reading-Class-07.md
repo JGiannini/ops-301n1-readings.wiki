@@ -18,3 +18,5 @@
 * Also commonly used between clients and a second web server as an SSL/TLS terminator or web accelerator
 * NGINX can handle the things that slow down sites usually, like negotiating SSL/TLS or compressing and caching content for better performance. 
 * Dynamic sites ysing technologies like Node.js and PHP frequently use NGINX as a content cache and reverse proxy to load on application servers.
+
+Resource: https://www.nginx.com/resources/glossary/nginx/
