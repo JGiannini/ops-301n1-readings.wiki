@@ -17,3 +17,5 @@
 ## Port Forwarding
 * Intercepts the traffic sent to an IP address and port and redirects that traffic to a different IP address and port. 
 * Popular use case is for providing access to network services that are hodden behind the NAT from external networks. After configuring port forwarding rules, clients can access the services from outside the network by connecting to the router’s (host’s) external IP address and specified port. 
+
+Resource: https://www.nakivo.com/blog/virtualbox-network-setting-guide/
