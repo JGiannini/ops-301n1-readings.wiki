@@ -8,3 +8,4 @@ Welcome to Jamie's ops-301n1-readings wiki! The next greatest thing to Wikipedia
 6. [Network Traffic Analysis with Wireshark](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-06)
 7. [Web Server Deployment](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-07)
 8. [Routing](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-08)
+9. [Network Segmentation](#)
