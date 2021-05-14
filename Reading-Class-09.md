@@ -36,3 +36,7 @@ Different types of network zones we should consider establishing:
 * Customer Database - Consider compliance requirements, needs to be more secured than anything else. HIPAA, HiTRUST, FINRA, GDPR, PCI-DSS, etc.
 * Make sure you configure intrusion detection systems on both internally segmented network zones AND public-facing networks.
 
+Resources:
+* https://medium.com/@acropoiesis/cidr-block-notation-explained-in-2-minutes-1010ec0dbc15
+* https://www.comptia.org/blog/security-awareness-training-network-segmentation
+
