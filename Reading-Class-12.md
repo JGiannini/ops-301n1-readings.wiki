@@ -10,3 +10,6 @@
 * Local database: If we need to use the local running config of our router or switch we should create users first for authentication and then assign privilege levels to the user for authorization. 
 * ACS server: External ACS server is used for AAA whenever we need to configure both a router and ACS. This step includes creating a user, separate customized method list for authentication, authorization and accounting. Client or NAS (Network Access Server) sends authentication request to ACS server and the server makes the decision to allow the user to access the network resource or not via the credentials provided by the user. 
      * If the ACS server fails to authenticate the user, admins should use the local database of the device as backup (in the method list) to implement AAA. 
+
+### Resources:
+* https://www.geeksforgeeks.org/computer-network-aaa-authentication-authorization-and-accounting/
