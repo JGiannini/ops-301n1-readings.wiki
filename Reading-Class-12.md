@@ -13,7 +13,7 @@
 
 # RADIUS
 ## How it works
-* Clients sends the server a RADIUS authentication request. The client decided what is included in the request, not the server. Client is 100% responsible for everything in the request. 
+* Clients send the server a RADIUS authentication request. The client always decides what is included in the request, not the server. Client is 100% responsible for everything in the request. 
 
 ## Authorize Steps
 * RADIUS server looks at the request and asks, "Can I even deal with this request?" The answer depends on the type of authentication types enabled in the server, what the server can look up in a database, and what is included in the request. 
