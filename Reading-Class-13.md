@@ -26,12 +26,12 @@
 * Network TAPs are commonly used by monitoring and collection devices like APS. 
 * TAPs is also used in security applications 
 
-## TAPs Advantages:
+## TAPs Advantages
 * No risk of dropped packets
 * Monitors all packets
 * Gives us full visibility
 
-## TAPs Disadvantages:
+## TAPs Drawbacks
 * Devices sometimes requires two listening interfaces 
 * Expensive
 * No visibility on intra-switch traffic
