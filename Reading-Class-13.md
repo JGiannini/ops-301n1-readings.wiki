@@ -19,4 +19,23 @@
 * Also a good way to capture traffic on many ports at once
 
 ## How to Capture: Network TAP
-* 
+* Network Terminal Access Point (TAP) is the device we use to passively capture traffic on a network.
+* We can use this to monitor the traffic between two points in a network. 
+* A network TAP has three ports: A port, B port, and a monitor port.
+     * To place a tap between points A and B, the network cable between point A and point B gets replaced with a pair of cables, one that goes to the TAP's A port and the other one going to the TAP B's port. The job of the TAP is to pass all traffic between the two network points. TAP can also copy the traffic to its monitor port. 
+* Network TAPs are commonly used by monitoring and collection devices like APS. 
+* TAPs is also used in security applications 
+
+## TAPs Advantages:
+* No risk of dropped packets
+* Monitors all packets
+* Gives us full visibility
+
+## TAPs Disadvantages:
+* Devices sometimes requires two listening interfaces 
+* Expensive
+* No visibility on intra-switch traffic
+* Not appropriate for monitoring narrow traffic range
+
+### Resource:
+* https://accedian.com/blog/capture-network-traffic-span-vs-tap/
