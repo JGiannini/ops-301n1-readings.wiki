@@ -12,4 +12,4 @@ Welcome to Jamie's ops-301n1-readings wiki! The next greatest thing to Wikipedia
 10. [VPNs](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-10)
 11. [NAT](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-11)
 12. [Computer Network | AAA (Authentication, Authorization and Accounting, RADIUS](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-12)
-13. [Network Traffic Capture]()
+13. [Network Traffic Capture](https://github.com/JGiannini/ops-301n1-readings/wiki/Reading-Class-13)
